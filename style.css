@@ -27,7 +27,7 @@ th{width:200px;background-color:firebrick;color:white;}
 td{width:600px;}
 #submit{text-align:right;}
 
-.pr{width:610x;height:300px;}
+.pr{width:640px;height:300px;}
 
 @media screen and (max-width:979px) {
 #wrap{width:100%;}
